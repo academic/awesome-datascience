@@ -1,4 +1,4 @@
-﻿<div align="center"><img src="./assets/head.jpg"></div>
+<div align="center"><img src="./assets/head.jpg"></div>
 
 # AWESOME DATA SCIENCE
 
@@ -1156,6 +1156,7 @@ Some data mining competition platforms
 - [A community-curated database of well-known people, places, and things](https://developers.google.com/freebase/)
 - [Google Public Data](https://datacommons.org/)
 - [World Bank Data](https://data.worldbank.org/)
+- [Folkroom Living Cultural Traditions Dataset](https://github.com/akshaykrsingh25/folkroom-open-data) - Source-cited global dataset of living folk traditions with verified Wikidata identifiers, coordinates, UNESCO inscriptions, and vitality tiers in CSV, JSONL, and Croissant 1.0.
 - [NYC Taxi data](https://chriswhong.github.io/nyctaxi/)
 - [Open Data Philly](https://opendataphilly.org/) Connecting people with data for Philadelphia
 - [grouplens.org](https://grouplens.org/datasets/) Sample movie (with ratings), book and wiki datasets
