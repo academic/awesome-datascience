@@ -150,6 +150,7 @@ This section contains agent frameworks and tools that are useful for data scienc
 - [Spraay x402 Gateway](https://docs.spraay.app/#cat-research) - x402 payment gateway with 23 Research & Reference endpoints for AI agents: Wikipedia, arXiv, PubMed, Wikidata, academic citation lookup, entity extraction, and more. Pay-per-call in USDC on Base & Solana — no API keys or subscriptions. Also serves 150+ endpoints across 39 categories including geospatial, AI inference, DeFi, and compute. [GitHub](https://github.com/plagtech)
 
 - [Suppr](https://suppr.wilddata.cn/) - AI literature search, document translation, and deep-research workspace for researchers.
+- [DataCite Research Datasets DOI MCP](https://github.com/theluckystrike/datacite-research-datasets-doi-mcp) - Open-source Model Context Protocol server for querying public DataCite DOI metadata, research datasets, citations, and repository records with no API key required. MIT licensed.
 
 ### Workflow
 **[`^        back to top        ^`](#awesome-data-science)**
