@@ -819,6 +819,7 @@ This section includes some additional reading material, channels to watch, and t
 - [The Analytics Engineering Roundup](https://roundup.getdbt.com/about). A newsletter about data science. [Archive](https://roundup.getdbt.com/archive).
 - [Techpresso](https://dupple.com/techpresso). A free daily newsletter covering the most impactful developments in AI, ML, and tech. [Archive](https://dupple.com/techpresso).
 - [DiamantAI](https://newsletter.diamant-ai.com/). Practical AI engineering and generative AI explained simply: RAG, agents, and LLM application patterns for builders.
+- [The AI Engineer](https://theaiengineer.substack.com) - Weekly deep dives on production AI for AI/ML engineers: agents, inference, GPUs, retrieval and evals.
 - [Bamboo Weekly](https://www.bambooweekly.com) - Weekly pandas exercises based on current events and real-world public data, with fully worked solutions. Issues older than two years are free, as are the first two questions + answers in current issues. [Archive](https://www.bambooweekly.com/archive/).
 
 ### Mailing lists
