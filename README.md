@@ -1119,6 +1119,7 @@ Some data mining competition platforms
 | [<img src="https://data-literacy.geckoboard.com/assets/img/data-fallacies-to-avoid-preview.jpg" width="150" alt="Data Fallacies To Avoid" />](https://data-literacy.geckoboard.com/poster/)                                                 | A simple and friendly way of teaching your non-data scientist/non-statistician colleagues [how to avoid mistakes with data](https://data-literacy.geckoboard.com/poster/). From Geckoboard's [Data Literacy Lessons](https://data-literacy.geckoboard.com/). |
 
 ### Datasets
+- [bitemporal-open-feeds](https://github.com/datagoosedev/bitemporal-open-feeds) - 81 MIT-licensed point-in-time Parquet datasets (SEC EDGAR XBRL/13F/8-K, CFTC COT, US Treasury yields, BLS macro, World Bank GDP, FDA drug approvals, FINRA short volume) with immutable event and observation timestamps for zero-lookahead analysis in DuckDB, Polars, or Python. [Catalog](https://bitemporal.dev)
 - [openradar research dataset](https://openradar.fun/research) - Live and monthly frozen pay medians for IT jobs and freelance orders (CC BY 4.0), with methodology and CSV/JSON downloads.
 
 **[`^        back to top        ^`](#awesome-data-science)**
