@@ -1158,6 +1158,7 @@ Some data mining competition platforms
 - [Google Public Data](https://datacommons.org/)
 - [World Bank Data](https://data.worldbank.org/)
 - [Folkroom Living Cultural Traditions Dataset](https://github.com/akshaykrsingh25/folkroom-open-data) - Source-cited global dataset of living folk traditions with verified Wikidata identifiers, coordinates, UNESCO inscriptions, and vitality tiers in CSV, JSONL, and Croissant 1.0.
+- [Classic Guitar Pedal Circuits Dataset](https://pedalsort.com/research) - CC-BY 4.0 open dataset of 72 canonical analog guitar pedal circuits (1962–2016) with topology summaries, 288 technical traits, and baseline vintage USD valuations in CSV and JSON (CERN Zenodo DOI 10.5281/zenodo.25012608; [GitHub](https://github.com/0xDrummer/classic-pedal-circuits)).
 - [NYC Taxi data](https://chriswhong.github.io/nyctaxi/)
 - [Open Data Philly](https://opendataphilly.org/) Connecting people with data for Philadelphia
 - [grouplens.org](https://grouplens.org/datasets/) Sample movie (with ratings), book and wiki datasets
