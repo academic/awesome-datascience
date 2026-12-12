@@ -1272,6 +1272,7 @@ Some data mining competition platforms
 - [Awesome Evidence Synthesis](https://github.com/evidencesynthesis-tools/awesome-evidence-synthesis) - A curated list of open-source tools for systematic reviews, meta-analysis, and evidence synthesis.
 - [Awesome Python Math Packages](https://github.com/VascoSch92/awesome-python-math-packages) - A curated list of Python packages for mathematics, from linear algebra and optimization to statistics and topology.
 - [AI Dev Jobs](https://aidevboard.com/) - Job board focused on AI/ML engineering roles with 5,400+ listings and a free REST API.
+- [Data Job House](https://datajobhouse.com/) - Job board for data engineering, analytics, BI, data science and ML/AI roles that lists only jobs from employers' own careers sites.
 
 
 ### Hobby
