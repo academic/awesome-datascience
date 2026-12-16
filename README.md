@@ -576,6 +576,7 @@ These are some Machine Learning and Data Mining algorithms and models help you t
 | [Neptune.ai](https://neptune.ai) | Community-friendly platform supporting data scientists in creating and sharing machine learning models. Neptune facilitates teamwork, infrastructure management, models comparison and reproducibility. |
 | [steppy](https://github.com/minerva-ml/steppy) | Lightweight, Python library for fast and reproducible machine learning experimentation. Introduces very simple interface that enables clean machine learning pipeline design. |
 | [steppy-toolkit](https://github.com/minerva-ml/steppy-toolkit) | Curated collection of the neural networks, transformers and models that make your machine learning work faster and more effective. |
+| [ztxexp](https://github.com/ztxtech/ztxexp) | Python experiment runner that executes configuration grids, saves each run's parameters, status and metrics locally, reruns only configurations without a successful run, and compares results in pandas. |
 | [Datalab from Google](https://docs.cloud.google.com/gemini-enterprise-agent-platform/notebooks/workbench/introduction) | easily explore, visualize, analyze, and transform data using familiar languages, such as Python and SQL, interactively. |
 | [Hortonworks Sandbox](https://www.cloudera.com/services-and-support/open-source-platform-self-supporters.html) | is a personal, portable Hadoop environment that comes with a dozen interactive Hadoop tutorials. |
 | [R](https://www.r-project.org/) | is a free software environment for statistical computing and graphics. |
