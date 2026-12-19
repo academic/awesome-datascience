@@ -142,6 +142,7 @@ This section contains agent frameworks and tools that are useful for data scienc
 - [YYLO](https://github.com/yylo-dev/yylo) - Open-source command-line orchestrator for coding agents and repeatable workflows, with typed task, validation, merge, and release-readiness boundaries and receipt-backed repository changes. MIT licensed, installable via npm.
 - [YYLO Ledger](https://github.com/yylo-dev/yylo-ledger) - Command-line task and workflow ledger for coding-agent projects: stores the Kanban board and task state as hash-chained Markdown inside the repository, tracks receipts and archives, and drives typed merge and release flows across agent worktrees. MIT licensed.
 - [TrustMesh](https://github.com/truongnguyen217011-ai/trustmesh-agentic-web) - Open-source browser-local dual-site agentic website implementation (Worldwide Agentic Web MVP Profile 0.3) and zero-dependency conformance validator CLI/ESM library with Neuro SAN multi-agent graphs and typed action boundaries. MIT licensed.
+- [Python Excel Automation Calculator & MCP](https://github.com/qordjr2037-ctrl/python-excel-automation-mcp) - Open-source browser-local Python Excel/CSV automation ROI calculator, pandas/openpyxl starter script generator, and offline MCP server.
 
 ### Research & Knowledge Retrieval
 - [BGPT MCP](https://bgpt.pro/mcp/) - MCP server that gives AI agents access to a database of scientific papers built from raw experimental data extracted from full-text studies. Returns 25+ structured fields per paper including methods, results, sample sizes, and quality scores.
