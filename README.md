@@ -1199,6 +1199,7 @@ Some data mining competition platforms
 - [BDE Score](https://github.com/hbhqq9/bde-score) - AI-powered multi-market stock analysis with transparent BDE scoring across 73 stocks (US/HK/A-share). EU AI Act Art.50 compliant. MIT license.
 - [Google Dataset Search](https://datasetsearch.research.google.com/) – Find datasets across the web.
 - [notesjor corpus-collection](https://notes.jan-oliver-ruediger.de/korpora/) - Free corpora (over 6 billion tokens) mostly German (both historically and in contemporary German).
+- [TRPData Empirical Corpus](https://github.com/lorem111/trpdata-corpus) - Aggregated computational sociology dataset quantifying 89 themes and 322 taxonomy leaves across 10,266 high-engagement historical posts (2013-2026, >=100 score threshold, 70,465 coded items). Strictly aggregated JSON/CSV statistics only (no raw post text or usernames), with codebook and `CITATION.cff`, CC BY 4.0, no login.
 - [CLARIN-Repository](https://lindat.mff.cuni.cz/repository/home) - CLARIN is a European repository for scientific datasets.
 - [GBIF](https://www.gbif.org/) - Global Biodiversity Information Facility: 2.4B+ species occurrence records. Free, open API for ecological modeling and ML research.
 - [FAOSTAT](https://www.fao.org/faostat/en/) - UN FAO statistics on food production, trade, land use, and emissions for 245+ countries. Free API and bulk download.
