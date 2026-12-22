@@ -1160,6 +1160,7 @@ Some data mining competition platforms
 - [Google Public Data](https://datacommons.org/)
 - [World Bank Data](https://data.worldbank.org/)
 - [Folkroom Living Cultural Traditions Dataset](https://github.com/akshaykrsingh25/folkroom-open-data) - Source-cited global dataset of living folk traditions with verified Wikidata identifiers, coordinates, UNESCO inscriptions, and vitality tiers in CSV, JSONL, and Croissant 1.0.
+- [Official Immigration Sources](https://github.com/runwhere-org/official-immigration-sources) - Verified open dataset of 297 primary government immigration, visa, labour, and legislation portals, 290 official government hostnames, and 58 government news RSS feeds across 32 countries in CSV, JSON, and OPML 2.0 (CC-BY-4.0 / MIT, no login).
 - [NYC Taxi data](https://chriswhong.github.io/nyctaxi/)
 - [Open Data Philly](https://opendataphilly.org/) Connecting people with data for Philadelphia
 - [grouplens.org](https://grouplens.org/datasets/) Sample movie (with ratings), book and wiki datasets
