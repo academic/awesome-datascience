@@ -847,6 +847,7 @@ This section includes some additional reading material, channels to watch, and t
 - [Siah](https://openresearch.wordpress.com/) a PhD student at Berkeley
 - [Louis Dorard](https://www.ownml.co/blog/) a technology guy with a penchant for the web and for data, big and small
 - [Machine Learning Mastery](https://machinelearningmastery.com/) about helping professional programmers confidently apply machine learning algorithms to address complex problems.
+- [PastAGI](https://pastagi.com/engineering/) - Engineering deep dives on AI serving costs, eval methodology, and inference economics.
 - [Daniel Forsyth](https://www.danielforsyth.me/) - Personal Blog
 - [Data Science Weekly](https://www.datascienceweekly.org/) - Weekly News Blog
 - [Revolution Analytics](https://blog.revolutionanalytics.com/) - Data Science Blog
