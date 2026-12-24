@@ -1094,6 +1094,7 @@ Some data mining competition platforms
 - [DrivenData](https://www.drivendata.org/)
 - [Analytics Vidhya](https://www.analyticsvidhya.com/datahack/)
 - [InnoCentive](https://www.innocentive.com/)
+- [AI Contest](https://aicontest.info/)
 
 ## Fun
 
