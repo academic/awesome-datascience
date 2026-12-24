@@ -905,6 +905,7 @@ This section includes some additional reading material, channels to watch, and t
 - [Scaler Blogs](https://www.scaler.com/blog/) - Educational content on software development, AI, and career growth in tech.
 - [Mlu github](https://mlu-explain.github.io/) - Mlu is developed amazon to help people in ml space you can learn everything from basics here with live diagrams
 - [Jan Oliver Rüdiger](https://notesjor.de/) - ML, DL and Data Science - with a focus on text-/data-mining
+- [Lynx Tech Blog](https://blog.lynxflow.co/en/) - Bilingual technical blog covering LLM engineering, fine-tuning empirical benchmarks, and open-source AI tooling.
 
 ### Presentations
 **[`^        back to top        ^`](#awesome-data-science)**
