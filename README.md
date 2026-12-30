@@ -665,6 +665,7 @@ These are some Machine Learning and Data Mining algorithms and models help you t
 | [MLflow](https://mlflow.org/) | MLOps framework for managing ML models across their full lifecycle |
 | [cleanlab](https://github.com/cleanlab/cleanlab) | Python library for data-centric AI and automatically detecting various issues in ML datasets |
 | [datagrade](https://github.com/ohalukdemirhan/datagrade) | R and Python package that scores the quality of a tabular dataset on the ISO/IEC 25012 data quality model, without needing a data dictionary. |
+| [shopify-csv-preflight](https://github.com/ww1049282751/shopify-csv-preflight) | Zero-dependency Node.js CLI preflight validator for Shopify & WooCommerce supplier CSVs — catches Excel 1.23E+11 barcode truncation, stripped UPC/EAN leading zeros, European comma decimals, UTF-8 BOM drift, and duplicate SKUs |
 | [AutoGluon](https://github.com/autogluon/autogluon) | AutoML to easily produce accurate predictions for image, text, tabular, time-series, and multi-modal data |
 | [Arize AI](https://arize.com/) | Arize AI community tier observability tool for monitoring machine learning models in production and root-causing issues such as data quality and performance drift. |
 | [Aureo.io](https://aureo.io) | Aureo.io is a low-code platform that focuses on building artificial intelligence. It provides users with the capability to create pipelines, automations and integrate them with artificial intelligence models – all with their basic data. |
