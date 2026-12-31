@@ -1132,6 +1132,7 @@ Some data mining competition platforms
 - [Packrift Packaging Optimization Benchmark Corpus](https://packrift.github.io/packaging-optimization-benchmark-corpus/) - Public packaging product dataset generated from 1,000 exact-spec SKU records, with downloadable CSV and JSON files for ecommerce fulfillment and warehouse analysis.
 - [Pokemon Card Centering Measurements](https://github.com/rrh1441/pokemon-card-centering-measurements) - 320 measured PSA-style centering annotations (left/right and top/bottom border percentages, tilt) across 302 real eBay-listed Pokemon cards. CSV, CC BY 4.0, Zenodo DOI.
 - [Evidaxis Momentum Snapshots](https://evidaxis.org) - Weekly snapshots of public development and citation activity for open-source and research-native AI systems, content-addressed and byte-reproducible from public inputs. JSON and CSV per snapshot date, CC0, DOI 10.5281/zenodo.21076011.
+- [AI News Observatory](https://aiunderstanding.org/research/ai-news-observatory) - Live, reproducible dataset tracking primary-source-verified AI news coverage across topics and publishers from AI Understanding (501(c)(3) nonprofit). Downloadable CSV and JSON with documented methodology and public correction log, CC BY 4.0.
 - [hadoopilluminated.com](https://hadoopilluminated.com/hadoop_illuminated/Public_Bigdata_Sets.html)
 - [data.gov](https://catalog.data.gov/) - The home of the U.S. Government's open data
 - [United States Census Bureau](https://www.census.gov/)
