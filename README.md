@@ -1216,6 +1216,7 @@ Some data mining competition platforms
 - [The Deploy Log](https://github.com/dotcomjack/the-deploy-log) - AI products, models and APIs that shipped and are available now: 1,663 rows from 124 companies (October 2026), each dated and linked to the publisher's own page, refreshed daily from [deployedbyai.com/log](https://deployedbyai.com/log/?k=awesome). CSV and JSON, CC BY 4.0, no login.
 - [BenchAtlas](https://otterllm.github.io/BenchAtlas) - Up-to-date visualization atlas of all public Hugging Face LLM benchmarks across years, analyzed daily to trace how the AI evaluation frontier evolves. Includes an interactive visual atlas and reproducible pipeline on [GitHub](https://github.com/OtterLLM/BenchAtlas). CSV and JSON, no login, MIT / CC BY 4.0.
 - [ModelShelf](https://modelshelf.cv/) - Bilingual (English and Arabic) curated directory of 20 open ML datasets and 10 developer APIs for students, recording primary-source licenses, sign-up needs, hardware fit, and runnable starter code ([GitHub](https://github.com/sama-moataz/ModelShelf)). No login, MIT.
+- [Sumlator Open Web Intelligence Datasets](https://github.com/sumlator/sumlator-open-datasets) - Open CC BY 4.0 Apache Parquet (ZSTD) and CSV.gz web infrastructure datasets (global domain rankings, technology stacks, AI-crawler `robots.txt` policies, DNS/TLS/email posture, hosting/ASN concentration, and aggregate web CVE telemetry), directly queryable over HTTPS with DuckDB and no login ([sumlator.com/datasets](https://sumlator.com/datasets)).
 
 
 
